@@ -1,0 +1,4 @@
+interface:
+  display_name: "梦幻柔焦"
+  short_description: "用 AI 在布局完全不动的前提下,给照片加流动模糊梦幻感,不重绘、不改人、不加水印。"
+  default_prompt: "Use $photo-dreamy-blur-skill to apply a Dreamy Blur treatment to this photo with strict layout preservation: keep the composition, subject position, scale, angle, face, and scene exactly as in the original — do not move, resize, crop, or redraw anything. Dreaminess comes only from directional flow blur, soft focus, and gentle glow, derived from the photo's own motion or light (a still photo gets gentle soft focus only, never radial or streak blur). Do not beautify the person. Add no watermark, text, "AI generated" label, raindrops, fog, grain, flares, color cast, or vignette. Output 3:4 vertical."
