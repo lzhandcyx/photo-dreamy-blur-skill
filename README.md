@@ -68,49 +68,49 @@ Examples generated with this skill (left: original / right: dreamy soft-focus). 
 
 ### 1. Woman in a sunflower field
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original |
 | --- | --- |
 | ![Original](assets/example1_1.jpeg) | ![Dreamy](assets/example1.jpg) |
 
 ### 2. City park path
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original |
 | --- | --- |
 | ![Original](assets/example2_1.jpeg) | ![Dreamy](assets/example2.jpg) |
 
 ### 3. Blue sky and lawn
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original                       |
 | --- | --- |
 | ![Original](assets/example3_1.jpeg) | ![Dreamy](assets/example3.jpg) |
 
 ### 4. Green trees in sunlight
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original |
 | --- | --- |
 | ![Original](assets/example4_1.jpeg) | ![Dreamy](assets/example4.jpg) |
 
 ### 5. Woman picnicking on grass
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original |
 | --- | --- |
 | ![Original](assets/example5_1.jpeg) | ![Dreamy](assets/example5.jpg) |
 
 ### 6. Pavilion bridge on a lake
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original |
 | --- | --- |
 | ![Original](assets/example6_1.jpeg) | ![Dreamy](assets/example6.jpg) |
 
 ### 7. Autumn walk through the woods
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original |
 | --- | --- |
 | ![Original](assets/example7_1.jpeg) | ![Dreamy](assets/example7.jpg) |
 
 ### 8. Stone villa among trees
 
-| Original | Dreamy Blur |
+| Dreamy Blur | Original |
 | --- | --- |
 | ![Original](assets/example8_1.jpeg) | ![Dreamy](assets/example8.jpg) |
 
